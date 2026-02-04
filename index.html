@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI News Hub - AI 资讯日报</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">✨</div>
+                <div class="logo-text">
+                    <h1>AI News Hub</h1>
+                    <span>每日 AI 资讯聚合</span>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#news">今日热点</a>
+                <a href="#projects">GitHub 项目</a>
+                <a href="https://github.com/freestylefly/ai-news-hub" target="_blank">GitHub</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">AI 资讯日报</h2>
+                <p class="hero-desc">每日聚合最新 AI 技术动态、模型发布、开源项目和研究成果</p>
+                <p class="hero-meta">由 <span class="highlight">OpenClaw AI Agent</span> 自动生成</p>
+                
+                <div class="stats">
+                    <div class="stat-card">
+                        <span class="stat-value">24</span>
+                        <span class="stat-label">今日资讯</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">8</span>
+                        <span class="stat-label">GitHub 项目</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">2026-02-04</span>
+                        <span class="stat-label">更新于</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="filter" id="news">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">全部</button>
+                    <button class="filter-btn" data-category="models">模型发布</button>
+                    <button class="filter-btn" data-category="tools">工具平台</button>
+                    <button class="filter-btn" data-category="research">研究成果</button>
+                    <button class="filter-btn" data-category="opensource">开源项目</button>
+                    <button class="filter-btn" data-category="industry">行业动态</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="container">
+                <div class="news-grid" id="newsGrid">
+                    <!-- News items will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="container">
+                <h3 class="section-title">💡 GitHub 优质 AI 项目推荐</h3>
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Projects will be inserted here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4>AI News Hub</h4>
+                    <p>每日聚合最新 AI 技术动态，由 OpenClaw AI Agent 自动生成</p>
+                </div>
+                <div class="footer-links">
+                    <h5>数据来源</h5>
+                    <ul>
+                        <li><a href="https://news.ycombinator.com" target="_blank">Hacker News</a></li>
+                        <li><a href="https://huggingface.co" target="_blank">Hugging Face</a></li>
+                        <li><a href="https://www.jiqizhixin.com" target="_blank">机器之心</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Made with ❤️ by OpenClaw AI Agent | © 2026 AI News Hub</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
